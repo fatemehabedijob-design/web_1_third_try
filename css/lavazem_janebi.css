@@ -1,0 +1,3241 @@
+.total {
+  width: 75vw;
+  height: 770px;
+  background-color: white;
+  margin-top: 160px;
+  margin-right: 220px;
+  display: flex;
+  flex-flow: row wrap;
+  position: relative;
+  .dastebandiha {
+    width: 20%;
+    height: 95%;
+    padding-left: 20px;
+    padding-right: 10px;
+    background-color: white;
+    border-radius: 12px;
+    border-color: #e2e8f0;
+
+    .txt__1 {
+      width: 100%;
+      height: 10%;
+      background-color: white;
+      font-family: var(--shabnam);
+      font-size: 18px;
+      color: #0a5abd;
+      font-weight: 600;
+      display: flex;
+      align-items: center;
+      box-shadow: 0 0 3px 0 rgba(0, 0, 0, 0.1);
+      border-radius: 15px;
+    }
+    .sub {
+      width: 100%;
+      height: 90%;
+      background-color: white;
+      display: flex;
+      flex-flow: row wrap;
+      box-shadow: 0 0 3px 0 rgba(0, 0, 0, 0.1);
+      border-radius: 12px;
+      .link {
+        width: 100%;
+        height: 6%;
+        background-color: #f5f5f5;
+        box-shadow: 0 0 3px 0 rgba(0, 0, 0, 0.1);
+        border-radius: 12px;
+        display: flex;
+        align-items: center;
+        padding-right: 8px;
+        font-family: var(--shabnam);
+        font-size: 14px;
+        text-decoration: none;
+        color: black;
+        margin-right: 5px;
+        &:hover {
+          background-color: #e2e8f0;
+        }
+      }
+    }
+  }
+  .mobile_va_comp {
+    width: 80%;
+    height: 130px;
+    background-color: white;
+    border-radius: 12px;
+    border-color: #e2e8f0;
+    box-shadow: 0 0 3px 0 rgba(0, 0, 0, 0.1);
+    display: flex;
+    flex-flow: row wrap;
+    position: absolute;
+    right: 290px;
+
+    .lavazem_txt {
+      width: 20%;
+      height: 10%;
+      font-size: 16.4px;
+      margin-top: 15px;
+      font-family: var(--shabnam);
+      margin-right: 10px;
+      margin-left: 20px;
+
+      color: #757575;
+      font-family: var(--shabnam);
+    }
+    .txt__kahne {
+      font-family: var(--shabnam);
+      font-size: 12px;
+      position: absolute;
+      top: 50px;
+      right: 12px;
+      color: #757575;
+      &:hover {
+        color: black;
+      }
+      img {
+        width: 10px;
+        height: 10px;
+      }
+    }
+    .txt__archive {
+      font-family: var(--shabnam);
+      font-size: 12px;
+      margin-right: 15px;
+      position: absolute;
+      top: 30px;
+      right: 40px;
+      color: #757575;
+      &:hover {
+        color: black;
+      }
+      img {
+        width: 10px;
+        height: 10px;
+        margin-top: 20px;
+        margin-right: 5px;
+      }
+    }
+    .txt__lavaz {
+      font-family: var(--shabnam);
+      font-size: 12px;
+      margin-right: 120px;
+      position: absolute;
+      top: 30px;
+      right: 40px;
+      color: #0a5abd;
+      img {
+        width: 10px;
+        height: 10px;
+        margin-top: 20px;
+        margin-right: 5px;
+      }
+    }
+    .txt__moratab {
+      font-family: var(--shabnam);
+      font-size: 14px;
+      position: absolute;
+      top: 90px;
+      right: 35px;
+      color: #757575;
+
+      img {
+        width: 20px;
+        height: 20px;
+        position: absolute;
+        right: -25px;
+      }
+    }
+    .txt__jadid {
+      font-family: var(--shabnam);
+      font-size: 14px;
+      font-weight: bold;
+      position: absolute;
+      top: 89px;
+      right: 130px;
+      color: #757575;
+    }
+    .txt__porforush {
+      font-family: var(--shabnam);
+      font-size: 14px;
+
+      position: absolute;
+      top: 89px;
+      right: 200px;
+      color: #757575;
+      transition: 300ms;
+      &:hover {
+        color: black;
+      }
+    }
+    .txt__arzantarin {
+      font-family: var(--shabnam);
+      font-size: 14px;
+      position: absolute;
+      top: 89px;
+      right: 310px;
+      color: #757575;
+      transition: 300ms;
+      &:hover {
+        color: black;
+      }
+    }
+    .txt__gerantarin {
+      font-family: var(--shabnam);
+      font-size: 14px;
+      position: absolute;
+      top: 89px;
+      right: 410px;
+      color: #757575;
+      transition: 300ms;
+      &:hover {
+        color: black;
+      }
+    }
+    .kala {
+      font-family: var(--shabnam);
+      font-family: var(--perNum);
+      font-size: 18px;
+      font-weight: 700;
+      position: absolute;
+      top: 89px;
+      right: 910px;
+      color: #757575;
+    }
+  }
+  .card_1 {
+    width: 25%;
+    height: 70%;
+    background-color: white;
+    border-radius: 12px;
+    border-color: #e2e8f0;
+    display: flex;
+    flex-flow: row wrap;
+    position: absolute;
+    top: 140px;
+    right: 290px;
+    justify-content: center;
+    display: flex;
+    box-shadow: 0 0 3px 0 rgba(0, 0, 0, 0.2);
+
+    a:hover {
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+      border-radius: 12px;
+    }
+    .img__card {
+      width: 95%;
+      height: 50%;
+      padding-top: 5px;
+      border-radius: 12px;
+    }
+    .dot__dot {
+      width: 12px;
+      height: 12px;
+      img {
+        width: 25px;
+        height: 25px;
+        position: absolute;
+        right: 295px;
+        top: 0;
+      }
+    }
+    .txt__1 {
+      width: 100%;
+      height: 10%;
+      position: absolute;
+      top: 320px;
+      span {
+        width: 100%;
+        height: 100%;
+        font-family: var(--shabnam);
+        font-family: var(--perNum);
+        font-size: 12px;
+        color: black;
+        display: flex;
+        flex-flow: row wrap;
+        align-items: center;
+        justify-content: center;
+      }
+    }
+    .txt__2 {
+      width: 100%;
+      height: 10%;
+      position: absolute;
+      top: 375px;
+      right: 45px;
+      span {
+        width: 75%;
+        height: 100%;
+        font-family: var(--shabnam);
+        font-family: var(--perNum);
+        font-size: 14px;
+        color: black;
+        display: flex;
+        flex-flow: row wrap;
+      }
+    }
+    .price {
+      width: 100%;
+      height: 20%;
+      position: absolute;
+      top: 450px;
+      display: flex;
+      flex-flow: row wrap;
+      border-top: 1px solid #e2e8f0;
+      align-items: center;
+      .number {
+        font-family: var(--perNum);
+        font-size: 20px;
+        color: #0a5abd;
+        font-weight: bold;
+        font-size: 18px;
+        position: absolute;
+        right: 200px;
+      }
+      .toman {
+        font-family: var(--shabnam);
+        font-size: 14px;
+        color: black;
+        position: absolute;
+        right: 275px;
+      }
+    }
+  }
+  .card_2 {
+    width: 25%;
+    height: 70%;
+    background-color: white;
+    border-radius: 12px;
+    border-color: #e2e8f0;
+    box-shadow: 0 0 3px 0 rgba(0, 0, 0, 0.2);
+    display: flex;
+    flex-flow: row wrap;
+    position: absolute;
+    top: 140px;
+    right: 630px;
+    justify-content: center;
+    display: flex;
+    a:hover {
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+      border-radius: 12px;
+    }
+    .img__card {
+      width: 95%;
+      height: 50%;
+      padding-top: 5px;
+      border-radius: 12px;
+    }
+    .dot__dot {
+      width: 12px;
+      height: 12px;
+      img {
+        width: 25px;
+        height: 25px;
+        position: absolute;
+        right: 295px;
+        top: 0;
+      }
+    }
+    .dot_2 {
+      width: 12px;
+      height: 12px;
+
+      img {
+        width: 25px;
+        height: 25px;
+        position: absolute;
+        right: 295px;
+        top: 20px;
+      }
+    }
+    .txt__1 {
+      width: 100%;
+      height: 10%;
+      position: absolute;
+      top: 320px;
+      span {
+        width: 100%;
+        height: 100%;
+        font-family: var(--shabnam);
+        font-family: var(--perNum);
+        font-size: 12px;
+        color: black;
+        display: flex;
+        flex-flow: row wrap;
+        align-items: center;
+        justify-content: center;
+      }
+    }
+    .txt__2 {
+      width: 100%;
+      height: 10%;
+      position: absolute;
+      top: 375px;
+      right: 55px;
+      span {
+        width: 75%;
+        height: 100%;
+        font-family: var(--shabnam);
+        font-family: var(--perNum);
+        font-size: 14px;
+        color: black;
+        display: flex;
+        flex-flow: row wrap;
+      }
+    }
+    .price {
+      width: 100%;
+      height: 20%;
+      position: absolute;
+      top: 450px;
+      display: flex;
+      flex-flow: row wrap;
+      border-top: 1px solid #e2e8f0;
+      align-items: center;
+      .number {
+        font-family: var(--perNum);
+        font-size: 20px;
+        color: #0a5abd;
+        font-weight: bold;
+        font-size: 18px;
+        position: absolute;
+        right: 200px;
+      }
+      .toman {
+        font-family: var(--shabnam);
+        font-size: 14px;
+        color: black;
+        position: absolute;
+        right: 275px;
+      }
+    }
+  }
+  .card_3 {
+    width: 25%;
+    height: 70%;
+    background-color: white;
+    border-radius: 12px;
+    border-color: #e2e8f0;
+    display: flex;
+    flex-flow: row wrap;
+    position: absolute;
+    top: 140px;
+    right: 970px;
+    justify-content: center;
+    display: flex;
+    box-shadow: 0 0 3px 0 rgba(0, 0, 0, 0.2);
+
+    a:hover {
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+      border-radius: 12px;
+    }
+    .img__card {
+      width: 95%;
+      height: 50%;
+      padding-top: 5px;
+      border-radius: 12px;
+    }
+    .dot__dot {
+      width: 12px;
+      height: 12px;
+      img {
+        width: 25px;
+        height: 25px;
+        position: absolute;
+        right: 295px;
+        top: 0;
+      }
+    }
+    .txt__1 {
+      width: 100%;
+      height: 10%;
+      position: absolute;
+      top: 320px;
+      span {
+        width: 100%;
+        height: 100%;
+        font-family: var(--shabnam);
+        font-family: var(--perNum);
+        font-size: 12px;
+        color: black;
+        display: flex;
+        flex-flow: row wrap;
+        align-items: center;
+        justify-content: center;
+      }
+    }
+    .txt__2 {
+      width: 100%;
+      height: 10%;
+      position: absolute;
+      top: 375px;
+      right: 45px;
+      span {
+        width: 75%;
+        height: 100%;
+        font-family: var(--shabnam);
+        font-family: var(--perNum);
+        font-size: 14px;
+        color: black;
+        display: flex;
+        flex-flow: row wrap;
+      }
+    }
+    .price {
+      width: 100%;
+      height: 20%;
+      position: absolute;
+      top: 450px;
+      display: flex;
+      flex-flow: row wrap;
+      border-top: 1px solid #e2e8f0;
+      align-items: center;
+      .number {
+        font-family: var(--perNum);
+        font-size: 20px;
+        color: #0a5abd;
+        font-weight: bold;
+        font-size: 18px;
+        position: absolute;
+        right: 200px;
+      }
+      .toman {
+        font-family: var(--shabnam);
+        font-size: 14px;
+        color: black;
+        position: absolute;
+        right: 275px;
+      }
+    }
+  }
+}
+.filter {
+  width: 270px;
+  height: 130px;
+  background-color: white;
+  box-shadow: 0 1px 10px rgba(0, 0, 0, 0.2);
+  margin-right: 220px;
+  margin-bottom: 20px;
+  margin-top: -20px;
+  position: relative;
+  border-radius: 12px;
+  padding-top: 10px;
+  .txt_filter {
+    width: 100%;
+    height: 20%;
+    position: absolute;
+    font-family: var(--shabnam);
+    font-size: 18px;
+    font-weight: 600;
+    color: #0a5abd;
+    border-radius: 12px;
+    padding: 8px;
+    box-sizing: border-box;
+  }
+
+  .toggle-container {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 8px;
+    position: absolute;
+    top: 50px;
+  }
+
+  .toggle-container-2 {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 8px;
+    position: absolute;
+    top: 90px;
+  }
+  .toggle-label {
+    font-size: 14px;
+    font-family: var(--shabnam);
+    color: #757575;
+  }
+
+  .toggle-switch {
+    width: 50px;
+    height: 25px;
+    background-color: #ccc;
+    border-radius: 15px;
+    position: relative;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    border: none;
+    outline: none;
+  }
+
+  .toggle-switch::before {
+    content: "";
+    position: absolute;
+    width: 18px;
+    height: 18px;
+    background-color: white;
+    border-radius: 50%;
+    top: 3.2px;
+    left: 2px;
+    transition: transform 0.3s ease;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+  }
+
+  .toggle-switch.on {
+    background-color: #2196f3;
+  }
+
+  .toggle-switch.on::before {
+    transform: translateX(30px);
+  }
+
+  .toggle-switch:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+  }
+}
+.mahdudeh_gheymat {
+  width: 270px;
+  height: 270px;
+  background-color: white;
+  box-shadow: 0 1px 10px rgba(0, 0, 0, 0.2);
+  margin-right: 220px;
+  margin-bottom: 20px;
+
+  position: relative;
+  border-radius: 12px;
+  padding-top: 10px;
+  .txt_mahdudeh {
+    width: 100%;
+    height: 20%;
+    position: absolute;
+    font-family: var(--shabnam);
+    font-size: 18px;
+    font-weight: 600;
+    color: #0a5abd;
+    border-radius: 12px;
+    padding: 8px;
+    box-sizing: border-box;
+  }
+  .txt_mah_2 {
+    width: 100%;
+    height: 20%;
+    position: absolute;
+    font-family: var(--shabnam);
+    font-size: 14px;
+    color: #757575;
+    border-radius: 12px;
+    padding: 8px;
+    box-sizing: border-box;
+    position: absolute;
+    top: 50px;
+  }
+  .txt_mah_3 {
+    width: 100%;
+    height: 20%;
+    position: absolute;
+    font-family: var(--shabnam);
+    font-family: var(--perNum);
+    font-size: 18px;
+    font-weight: 700;
+    color: black;
+    border-radius: 12px;
+    padding: 8px;
+    box-sizing: border-box;
+    position: absolute;
+    top: 46.5px;
+    right: 200px;
+  }
+  .txt_mah_4 {
+    width: 100%;
+    height: 20%;
+    position: absolute;
+    font-family: var(--shabnam);
+    font-family: var(--perNum);
+    font-size: 14px;
+    color: #757575;
+    border-radius: 12px;
+    padding: 8px;
+    box-sizing: border-box;
+    position: absolute;
+    top: 50px;
+    right: 220px;
+  }
+  .txt_mah_5 {
+    width: 100%;
+    height: 20%;
+    position: absolute;
+    font-family: var(--shabnam);
+    font-family: var(--perNum);
+    font-size: 14px;
+    color: #757575;
+    border-radius: 12px;
+    padding: 8px;
+    box-sizing: border-box;
+    position: absolute;
+    top: 92px;
+
+    border-radius: 0 !important;
+  }
+  .line_1 {
+    width: 90%;
+    height: 5%;
+    border-bottom: 1px solid #e2e8f0;
+    position: absolute;
+    top: 75px;
+    right: 10px;
+  }
+  .txt_mah_6 {
+    width: 100%;
+    height: 20%;
+    position: absolute;
+    font-family: var(--shabnam);
+    font-family: var(--perNum);
+    font-size: 18px;
+    font-weight: 700;
+    color: black;
+    border-radius: 12px;
+    padding: 8px;
+    box-sizing: border-box;
+    position: absolute;
+    top: 90px;
+    right: 120px;
+  }
+  .txt_mah_7 {
+    width: 100%;
+    height: 20%;
+    position: absolute;
+    font-family: var(--shabnam);
+    font-family: var(--perNum);
+    font-size: 14px;
+    color: #757575;
+    border-radius: 12px;
+    padding: 8px;
+    box-sizing: border-box;
+    position: absolute;
+    top: 92px;
+    right: 220px;
+  }
+  .line_2 {
+    width: 90%;
+    height: 5%;
+    border-bottom: 1px solid #e2e8f0;
+    position: absolute;
+    top: 120px;
+    right: 10px;
+  }
+  .line-container {
+    position: absolute;
+    display: flex;
+    align-items: center;
+    width: 250px; /* عرض کل کانتینر */
+    height: 20px;
+    cursor: pointer; /* cursor برای نشان دادن قابلیت کشیدن */
+    right: 12px;
+    top: 150px;
+  }
+
+  .line {
+    position: absolute;
+    top: 50%;
+    left: 0;
+    transform: translateY(-50%);
+    width: 100%;
+    height: 4px;
+    background-color: #0066cc; /* رنگ آبی */
+  }
+
+  .circle {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 18px;
+    height: 18px;
+    background-color: #0066cc; /* رنگ آبی */
+    border-radius: 50%;
+    cursor: grab; /* cursor دست برای کشیدن */
+    user-select: none; /* جلوگیری از انتخاب متن */
+  }
+
+  .circle:active {
+    cursor: grabbing; /* cursor دست بسته هنگام کشیدن */
+  }
+
+  .circle-left {
+    left: 0;
+  }
+
+  .circle-right {
+    left: calc(100% - 12px);
+  }
+  .btn_mah {
+    width: 100%;
+    height: 15%;
+    position: absolute;
+    top: 190px;
+    right: 25px;
+    button:hover {
+      background-color: rgb(10, 41, 90);
+    }
+    button {
+      width: 80%;
+      height: 100%;
+      background-color: #0a5abd;
+      border-radius: 12px;
+      border-color: transparent;
+
+      a {
+        font-family: var(--shabnam);
+        font-size: 14px;
+        color: #f5f5f5;
+        text-decoration: none;
+      }
+    }
+  }
+}
+.card_4 {
+  width: 19%;
+  height: 70%;
+  background-color: white;
+  border-radius: 12px;
+  border-color: #e2e8f0;
+  display: flex;
+  flex-flow: row wrap;
+  position: absolute;
+  top: 850px;
+  right: 510px;
+  justify-content: center;
+  box-shadow: 0 0 3px 0 rgba(0, 0, 0, 0.2);
+
+  a:hover {
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    border-radius: 12px;
+  }
+  .img__card {
+    width: 95%;
+    height: auto;
+    padding-top: 5px;
+    border-radius: 12px;
+  }
+  .dot__dot {
+    width: 12px;
+    height: 12px;
+    img {
+      width: 25px;
+      height: 25px;
+      position: absolute;
+      right: 295px;
+      top: 0;
+    }
+  }
+  .txt__1 {
+    width: 100%;
+    height: 10%;
+    position: absolute;
+    top: 320px;
+    span {
+      width: 100%;
+      height: 100%;
+      font-family: var(--shabnam);
+      font-family: var(--perNum);
+      font-size: 12px;
+      color: black;
+      display: flex;
+      flex-flow: row wrap;
+      align-items: center;
+      justify-content: center;
+    }
+  }
+  .txt__2 {
+    width: 100%;
+    height: 10%;
+    position: absolute;
+    top: 375px;
+    right: 45px;
+    span {
+      width: 75%;
+      height: 100%;
+      font-family: var(--shabnam);
+      font-family: var(--perNum);
+      font-size: 14px;
+      color: black;
+      display: flex;
+      flex-flow: row wrap;
+    }
+  }
+  .price {
+    width: 100%;
+    height: 20%;
+    position: absolute;
+    top: 450px;
+    right: 2px;
+    display: flex;
+    flex-flow: row wrap;
+    border-top: 1px solid #e2e8f0;
+    align-items: center;
+    .number {
+      font-family: var(--perNum);
+      font-size: 20px;
+      color: #0a5abd;
+      font-weight: bold;
+      font-size: 18px;
+      position: absolute;
+      right: 200px;
+    }
+    .toman {
+      font-family: var(--shabnam);
+      font-size: 14px;
+      color: black;
+      position: absolute;
+      right: 279px;
+    }
+  }
+}
+.card_5 {
+  width: 19%;
+  height: 70%;
+  background-color: white;
+  border-radius: 12px;
+  border-color: #e2e8f0;
+  display: flex;
+  flex-flow: row wrap;
+  position: absolute;
+  top: 850px;
+  right: 850px;
+  justify-content: center;
+  box-shadow: 0 0 3px 0 rgba(0, 0, 0, 0.2);
+
+  a:hover {
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    border-radius: 12px;
+  }
+  .img__card {
+    width: 95%;
+    height: auto;
+    padding-top: 5px;
+    border-radius: 12px;
+  }
+  .dot__dot {
+    width: 12px;
+    height: 12px;
+    img {
+      width: 25px;
+      height: 25px;
+      position: absolute;
+      right: 295px;
+      top: 0;
+    }
+  }
+  .txt__1 {
+    width: 100%;
+    height: 10%;
+    position: absolute;
+    top: 320px;
+    span {
+      width: 100%;
+      height: 100%;
+      font-family: var(--shabnam);
+      font-family: var(--perNum);
+      font-size: 12px;
+      color: black;
+      display: flex;
+      flex-flow: row wrap;
+      align-items: center;
+      justify-content: center;
+    }
+  }
+  .txt__2 {
+    width: 100%;
+    height: 10%;
+    position: absolute;
+    top: 375px;
+    right: 45px;
+    span {
+      width: 75%;
+      height: 100%;
+      font-family: var(--shabnam);
+      font-family: var(--perNum);
+      font-size: 14px;
+      color: black;
+      display: flex;
+      flex-flow: row wrap;
+    }
+  }
+  .price {
+    width: 100%;
+    height: 20%;
+    position: absolute;
+    top: 450px;
+    right: 2px;
+    display: flex;
+    flex-flow: row wrap;
+    border-top: 1px solid #e2e8f0;
+    align-items: center;
+    .number {
+      font-family: var(--perNum);
+      font-size: 20px;
+      color: #0a5abd;
+      font-weight: bold;
+      font-size: 18px;
+      position: absolute;
+      right: 200px;
+    }
+    .toman {
+      font-family: var(--shabnam);
+      font-size: 14px;
+      color: black;
+      position: absolute;
+      right: 279px;
+    }
+  }
+}
+.card_6 {
+  width: 19%;
+  height: 70%;
+  background-color: white;
+  border-radius: 12px;
+  border-color: #e2e8f0;
+  display: flex;
+  flex-flow: row wrap;
+  position: absolute;
+  top: 850px;
+  right: 1190px;
+  justify-content: center;
+  box-shadow: 0 0 3px 0 rgba(0, 0, 0, 0.2);
+
+  a:hover {
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    border-radius: 12px;
+  }
+  .img__card {
+    width: 95%;
+    height: auto;
+    padding-top: 5px;
+    border-radius: 12px;
+  }
+  .dot__dot {
+    width: 12px;
+    height: 12px;
+    img {
+      width: 25px;
+      height: 25px;
+      position: absolute;
+      right: 295px;
+      top: 0;
+    }
+  }
+  .txt__1 {
+    width: 100%;
+    height: 10%;
+    position: absolute;
+    top: 320px;
+    span {
+      width: 100%;
+      height: 100%;
+      font-family: var(--shabnam);
+      font-family: var(--perNum);
+      font-size: 12px;
+      color: black;
+      display: flex;
+      flex-flow: row wrap;
+      align-items: center;
+      justify-content: center;
+    }
+  }
+  .txt__2 {
+    width: 100%;
+    height: 10%;
+    position: absolute;
+    top: 375px;
+    right: 45px;
+    span {
+      width: 75%;
+      height: 100%;
+      font-family: var(--shabnam);
+      font-family: var(--perNum);
+      font-size: 14px;
+      color: black;
+      display: flex;
+      flex-flow: row wrap;
+    }
+  }
+  .price {
+    width: 100%;
+    height: 20%;
+    position: absolute;
+    top: 450px;
+    right: 2px;
+    display: flex;
+    flex-flow: row wrap;
+    border-top: 1px solid #e2e8f0;
+    align-items: center;
+    .number {
+      font-family: var(--perNum);
+      font-size: 20px;
+      color: #0a5abd;
+      font-weight: bold;
+      font-size: 18px;
+      position: absolute;
+      right: 200px;
+    }
+    .toman {
+      font-family: var(--shabnam);
+      font-size: 14px;
+      color: black;
+      position: absolute;
+      right: 279px;
+    }
+  }
+}
+.search_item_1 {
+  width: 270px;
+  height: 270px;
+  background-color: white;
+  box-shadow: 0 1px 10px rgba(0, 0, 0, 0.2);
+  margin-right: 220px;
+  margin-bottom: 20px;
+  position: relative;
+  border-radius: 12px;
+  .txt_brands {
+    width: 100%;
+    height: 20%;
+    position: absolute;
+    font-family: var(--shabnam);
+    font-size: 18px;
+    font-weight: 600;
+    color: #0a5abd;
+    border-radius: 12px;
+    padding: 15px;
+    box-sizing: border-box;
+  }
+  .search {
+    width: 100%;
+    height: 20%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: absolute;
+    top: 40px;
+    .search__center {
+      width: 80%;
+      height: 40px;
+      border-radius: 12px;
+      box-shadow: rgba(0, 0, 0, 0.5) 0px 1px 3px 0px;
+      display: flex;
+      flex-flow: row wrap;
+      justify-content: space-between;
+      .label {
+        width: 5%;
+        height: 90%;
+        font-size: 8px;
+        img {
+          width: 20px;
+          height: 20px;
+          display: flex;
+          justify-content: center;
+          align-items: center;
+          position: absolute;
+          top: 15px;
+        }
+      }
+      #search {
+        width: 89.9%;
+        height: 100%;
+        font-size: 14px;
+        padding: 5px;
+        background-color: transparent;
+        border: unset;
+        outline: unset;
+        font-family: var(--shabnam);
+        &::placeholder {
+          font-size: 12px;
+        }
+      }
+    }
+  }
+  .scrollable-list {
+    width: 100%;
+    max-height: 179px;
+    overflow-y: auto;
+    padding: 0;
+    margin: 0;
+    position: absolute;
+    top: 90px;
+  }
+
+  .brand-item {
+    display: flex;
+    align-items: center;
+    padding: 12px 15px;
+    border-bottom: 1px solid #f0f0f0;
+    cursor: pointer;
+    transition: background-color 0.2s;
+  }
+
+  .brand-item:hover {
+    background-color: #f8f9fa;
+  }
+
+  .brand-item:last-child {
+    border-bottom: none;
+  }
+
+  .brand-checkbox {
+    margin-left: 10px;
+    accent-color: #007bff;
+  }
+
+  .brand-name {
+    font-size: 14px;
+    color: #333;
+    font-family: var(--shabnam);
+  }
+
+  .scrollable-list::-webkit-scrollbar {
+    width: 7px;
+  }
+
+  .scrollable-list::-webkit-scrollbar-track {
+    background: #757575;
+    border-radius: 3px;
+  }
+
+  .scrollable-list::-webkit-scrollbar-thumb {
+    background: #0a5abd;
+    border-radius: 3px;
+  }
+
+  .scrollable-list::-webkit-scrollbar-thumb:hover {
+    background: #a8a8a8;
+  }
+}
+.search_item_2 {
+  width: 270px;
+  height: 315px;
+  background-color: white;
+  box-shadow: 0 1px 10px rgba(0, 0, 0, 0.2);
+  margin-right: 220px;
+  margin-bottom: 20px;
+  position: relative;
+  border-radius: 12px;
+  .txt_brands {
+    width: 100%;
+    height: 20%;
+    position: absolute;
+    font-family: var(--shabnam);
+    font-size: 18px;
+    font-weight: 600;
+    color: #0a5abd;
+    border-radius: 12px;
+    padding: 15px;
+    box-sizing: border-box;
+  }
+  .search {
+    width: 100%;
+    height: 20%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: absolute;
+    top: 40px;
+    .search__center {
+      width: 80%;
+      height: 40px;
+      border-radius: 12px;
+      box-shadow: rgba(0, 0, 0, 0.5) 0px 1px 3px 0px;
+      display: flex;
+      flex-flow: row wrap;
+      justify-content: space-between;
+      .label {
+        width: 5%;
+        height: 90%;
+        font-size: 8px;
+        img {
+          width: 20px;
+          height: 20px;
+          display: flex;
+          justify-content: center;
+          align-items: center;
+          position: absolute;
+          top: 15px;
+        }
+      }
+      #search {
+        width: 89.9%;
+        height: 100%;
+        font-size: 14px;
+        padding: 5px;
+        background-color: transparent;
+        border: unset;
+        outline: unset;
+        font-family: var(--shabnam);
+        &::placeholder {
+          font-size: 12px;
+        }
+      }
+    }
+  }
+  .scrollable-list {
+    width: 100%;
+    max-height: 210px;
+    overflow-y: auto;
+    padding: 0;
+    margin: 0;
+    position: absolute;
+    top: 90px;
+  }
+
+  .brand-item {
+    display: flex;
+    align-items: center;
+    padding: 12px 15px;
+    border-bottom: 1px solid #f0f0f0;
+    cursor: pointer;
+    transition: background-color 0.2s;
+  }
+
+  .brand-item:hover {
+    background-color: #f8f9fa;
+  }
+
+  .brand-item:last-child {
+    border-bottom: none;
+  }
+
+  .brand-checkbox {
+    margin-left: 10px;
+    accent-color: #007bff;
+  }
+
+  .brand-name {
+    flex: 1;
+    font-size: 14px;
+    color: #333;
+    font-family: var(--shabnam);
+  }
+  .brand-name_1 {
+    width: 13px;
+    height: 13px;
+    background-color: gold;
+    font-size: 20px;
+    color: #333;
+    font-family: var(--shabnam);
+    position: absolute;
+    right: 230px;
+    border-radius: 50px;
+  }
+
+  .brand-name_2 {
+    width: 13px;
+    height: 13px;
+    background-color: grey;
+    font-size: 20px;
+    color: #333;
+    font-family: var(--shabnam);
+    position: absolute;
+    right: 230px;
+    border-radius: 50px;
+  }
+  .brand-name_3 {
+    width: 13px;
+    height: 13px;
+    background-color: green;
+    font-size: 20px;
+    color: #333;
+    font-family: var(--shabnam);
+    position: absolute;
+    right: 230px;
+    border-radius: 50px;
+  }
+  .brand-name_4 {
+    width: 13px;
+    height: 13px;
+    background-color: orange;
+    font-size: 20px;
+    color: #333;
+    font-family: var(--shabnam);
+    position: absolute;
+    right: 230px;
+    border-radius: 50px;
+  }
+  .brand-name_5 {
+    width: 13px;
+    height: 13px;
+    background-color: pink;
+    font-size: 20px;
+    color: #333;
+    font-family: var(--shabnam);
+    position: absolute;
+    right: 230px;
+    border-radius: 50px;
+  }
+  .brand-name_6 {
+    width: 13px;
+    height: 13px;
+    background-color: purple;
+    font-size: 20px;
+    color: #333;
+    font-family: var(--shabnam);
+    position: absolute;
+    right: 230px;
+    border-radius: 50px;
+  }
+  .brand-name_7 {
+    width: 13px;
+    height: 13px;
+    background-color: red;
+    font-size: 20px;
+    color: #333;
+    font-family: var(--shabnam);
+    position: absolute;
+    right: 230px;
+    border-radius: 50px;
+  }
+  .brand-name_8 {
+    width: 13px;
+    height: 13px;
+    background-color: silver;
+    font-size: 20px;
+    color: #333;
+    font-family: var(--shabnam);
+    position: absolute;
+    right: 230px;
+    border-radius: 50px;
+  }
+  .brand-name_9 {
+    width: 13px;
+    height: 13px;
+    background-color: white;
+    font-size: 20px;
+    color: #333;
+    font-family: var(--shabnam);
+    position: absolute;
+    right: 230px;
+    border-radius: 50px;
+    border: 0.5px solid rgb(184, 182, 182);
+  }
+  .brand-name_10 {
+    width: 13px;
+    height: 13px;
+    background-color: yellow;
+    font-size: 20px;
+    color: #333;
+    font-family: var(--shabnam);
+    position: absolute;
+    right: 230px;
+    border-radius: 50px;
+  }
+  .scrollable-list::-webkit-scrollbar {
+    width: 7px;
+  }
+
+  .scrollable-list::-webkit-scrollbar-track {
+    background: #757575;
+    border-radius: 3px;
+  }
+
+  .scrollable-list::-webkit-scrollbar-thumb {
+    background: #0a5abd;
+    border-radius: 3px;
+  }
+
+  .scrollable-list::-webkit-scrollbar-thumb:hover {
+    background: #a8a8a8;
+  }
+}
+.pic {
+  width: 270px;
+  height: 150px;
+  background-color: white;
+  box-shadow: 0 1px 10px rgba(0, 0, 0, 0.2);
+  margin-right: 220px;
+  margin-bottom: 500px;
+  position: absolute;
+  border-radius: 12px;
+  .pic__pic {
+    width: 100%;
+    height: auto;
+    border-radius: 12px;
+  }
+}
+.card_7 {
+  width: 19%;
+  height: 70%;
+  background-color: white;
+  border-radius: 12px;
+  border-color: #e2e8f0;
+  display: flex;
+  flex-flow: row wrap;
+  position: absolute;
+  top: 1405px;
+  right: 508px;
+  justify-content: center;
+  box-shadow: 0 0 3px 0 rgba(0, 0, 0, 0.2);
+
+  a:hover {
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    border-radius: 12px;
+  }
+  .img__card {
+    width: 95%;
+    height: auto;
+    padding-top: 5px;
+    border-radius: 12px;
+  }
+  .dot__dot {
+    width: 12px;
+    height: 12px;
+    img {
+      width: 25px;
+      height: 25px;
+      position: absolute;
+      right: 295px;
+      top: 0;
+    }
+  }
+  .txt__1 {
+    width: 100%;
+    height: 10%;
+    position: absolute;
+    top: 320px;
+    span {
+      width: 100%;
+      height: 100%;
+      font-family: var(--shabnam);
+      font-family: var(--perNum);
+      font-size: 12px;
+      color: black;
+      display: flex;
+      flex-flow: row wrap;
+      align-items: center;
+      justify-content: center;
+    }
+  }
+  .txt__2 {
+    width: 100%;
+    height: 10%;
+    position: absolute;
+    top: 375px;
+    right: 45px;
+    span {
+      width: 75%;
+      height: 100%;
+      font-family: var(--shabnam);
+      font-family: var(--perNum);
+      font-size: 14px;
+      color: black;
+      display: flex;
+      flex-flow: row wrap;
+    }
+  }
+  .price {
+    width: 100%;
+    height: 20%;
+    position: absolute;
+    top: 450px;
+    right: 2px;
+    display: flex;
+    flex-flow: row wrap;
+    border-top: 1px solid #e2e8f0;
+    align-items: center;
+    .number {
+      font-family: var(--perNum);
+      font-size: 20px;
+      color: #0a5abd;
+      font-weight: bold;
+      font-size: 18px;
+      position: absolute;
+      right: 200px;
+    }
+    .toman {
+      font-family: var(--shabnam);
+      font-size: 14px;
+      color: black;
+      position: absolute;
+      right: 279px;
+    }
+  }
+}
+.card_8 {
+  width: 19%;
+  height: 70%;
+  background-color: white;
+  border-radius: 12px;
+  border-color: #e2e8f0;
+  display: flex;
+  flex-flow: row wrap;
+  position: absolute;
+  top: 1405px;
+  right: 850px;
+  justify-content: center;
+  box-shadow: 0 0 3px 0 rgba(0, 0, 0, 0.2);
+
+  a:hover {
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    border-radius: 12px;
+  }
+  .img__card {
+    width: 95%;
+    height: auto;
+    padding-top: 5px;
+    border-radius: 12px;
+  }
+  .dot__dot {
+    width: 12px;
+    height: 12px;
+    img {
+      width: 25px;
+      height: 25px;
+      position: absolute;
+      right: 295px;
+      top: 0;
+    }
+  }
+  .txt__1 {
+    width: 100%;
+    height: 10%;
+    position: absolute;
+    top: 320px;
+    span {
+      width: 100%;
+      height: 100%;
+      font-family: var(--shabnam);
+      font-family: var(--perNum);
+      font-size: 12px;
+      color: black;
+      display: flex;
+      flex-flow: row wrap;
+      align-items: center;
+      justify-content: center;
+    }
+  }
+  .txt__2 {
+    width: 100%;
+    height: 10%;
+    position: absolute;
+    top: 375px;
+    right: 45px;
+    span {
+      width: 75%;
+      height: 100%;
+      font-family: var(--shabnam);
+      font-family: var(--perNum);
+      font-size: 14px;
+      color: black;
+      display: flex;
+      flex-flow: row wrap;
+    }
+  }
+  .price {
+    width: 100%;
+    height: 20%;
+    position: absolute;
+    top: 450px;
+    right: 2px;
+    display: flex;
+    flex-flow: row wrap;
+    border-top: 1px solid #e2e8f0;
+    align-items: center;
+    .number {
+      font-family: var(--perNum);
+      font-size: 20px;
+      color: #0a5abd;
+      font-weight: bold;
+      font-size: 18px;
+      position: absolute;
+      right: 200px;
+    }
+    .toman {
+      font-family: var(--shabnam);
+      font-size: 14px;
+      color: black;
+      position: absolute;
+      right: 279px;
+    }
+  }
+}
+.card_9 {
+  width: 19%;
+  height: 70%;
+  background-color: white;
+  border-radius: 12px;
+  border-color: #e2e8f0;
+  display: flex;
+  flex-flow: row wrap;
+  position: absolute;
+  top: 1405px;
+  right: 1190px;
+  justify-content: center;
+  box-shadow: 0 0 3px 0 rgba(0, 0, 0, 0.2);
+
+  a:hover {
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    border-radius: 12px;
+  }
+  .img__card {
+    width: 95%;
+    height: auto;
+    padding-top: 5px;
+    border-radius: 12px;
+  }
+  .dot__dot {
+    width: 12px;
+    height: 12px;
+    img {
+      width: 25px;
+      height: 25px;
+      position: absolute;
+      right: 295px;
+      top: 0;
+    }
+  }
+  .txt__1 {
+    width: 100%;
+    height: 10%;
+    position: absolute;
+    top: 320px;
+    span {
+      width: 100%;
+      height: 100%;
+      font-family: var(--shabnam);
+      font-family: var(--perNum);
+      font-size: 12px;
+      color: black;
+      display: flex;
+      flex-flow: row wrap;
+      align-items: center;
+      justify-content: center;
+    }
+  }
+  .txt__2 {
+    width: 100%;
+    height: 10%;
+    position: absolute;
+    top: 375px;
+    right: 45px;
+    span {
+      width: 75%;
+      height: 100%;
+      font-family: var(--shabnam);
+      font-family: var(--perNum);
+      font-size: 14px;
+      color: black;
+      display: flex;
+      flex-flow: row wrap;
+    }
+  }
+  .price {
+    width: 100%;
+    height: 20%;
+    position: absolute;
+    top: 450px;
+    right: 2px;
+    display: flex;
+    flex-flow: row wrap;
+    border-top: 1px solid #e2e8f0;
+    align-items: center;
+    .number {
+      font-family: var(--perNum);
+      font-size: 20px;
+      color: #0a5abd;
+      font-weight: bold;
+      font-size: 18px;
+      position: absolute;
+      right: 200px;
+    }
+    .toman {
+      font-family: var(--shabnam);
+      font-size: 14px;
+      color: black;
+      position: absolute;
+      right: 279px;
+    }
+  }
+}
+.card_10 {
+  width: 19%;
+  height: 70%;
+  background-color: white;
+  border-radius: 12px;
+  border-color: #e2e8f0;
+  display: flex;
+  flex-flow: row wrap;
+  position: absolute;
+  top: 1960px;
+  right: 508px;
+  justify-content: center;
+  box-shadow: 0 0 3px 0 rgba(0, 0, 0, 0.2);
+
+  a:hover {
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    border-radius: 12px;
+  }
+  .img__card {
+    width: 95%;
+    height: auto;
+    padding-top: 5px;
+    border-radius: 12px;
+  }
+  .dot__dot {
+    width: 12px;
+    height: 12px;
+    img {
+      width: 25px;
+      height: 25px;
+      position: absolute;
+      right: 295px;
+      top: 0;
+    }
+  }
+  .txt__1 {
+    width: 100%;
+    height: 10%;
+    position: absolute;
+    top: 320px;
+    span {
+      width: 100%;
+      height: 100%;
+      font-family: var(--shabnam);
+      font-family: var(--perNum);
+      font-size: 12px;
+      color: black;
+      display: flex;
+      flex-flow: row wrap;
+      align-items: center;
+      justify-content: center;
+    }
+  }
+  .txt__2 {
+    width: 100%;
+    height: 10%;
+    position: absolute;
+    top: 375px;
+    right: 45px;
+    span {
+      width: 75%;
+      height: 100%;
+      font-family: var(--shabnam);
+      font-family: var(--perNum);
+      font-size: 14px;
+      color: black;
+      display: flex;
+      flex-flow: row wrap;
+    }
+  }
+  .price {
+    width: 100%;
+    height: 20%;
+    position: absolute;
+    top: 450px;
+    right: 2px;
+    display: flex;
+    flex-flow: row wrap;
+    border-top: 1px solid #e2e8f0;
+    align-items: center;
+    .number {
+      font-family: var(--perNum);
+      font-size: 20px;
+      color: #0a5abd;
+      font-weight: bold;
+      font-size: 18px;
+      position: absolute;
+      right: 200px;
+    }
+    .toman {
+      font-family: var(--shabnam);
+      font-size: 14px;
+      color: black;
+      position: absolute;
+      right: 279px;
+    }
+  }
+}
+.card_11 {
+  width: 19%;
+  height: 70%;
+  background-color: white;
+  border-radius: 12px;
+  border-color: #e2e8f0;
+  display: flex;
+  flex-flow: row wrap;
+  position: absolute;
+  top: 1960px;
+  right: 850px;
+  justify-content: center;
+  box-shadow: 0 0 3px 0 rgba(0, 0, 0, 0.2);
+
+  a:hover {
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    border-radius: 12px;
+  }
+  .img__card {
+    width: 95%;
+    height: auto;
+    padding-top: 5px;
+    border-radius: 12px;
+  }
+  .dot__dot {
+    width: 12px;
+    height: 12px;
+    img {
+      width: 25px;
+      height: 25px;
+      position: absolute;
+      right: 295px;
+      top: 0;
+    }
+  }
+  .txt__1 {
+    width: 100%;
+    height: 10%;
+    position: absolute;
+    top: 320px;
+    span {
+      width: 100%;
+      height: 100%;
+      font-family: var(--shabnam);
+      font-family: var(--perNum);
+      font-size: 12px;
+      color: black;
+      display: flex;
+      flex-flow: row wrap;
+      align-items: center;
+      justify-content: center;
+    }
+  }
+  .txt__2 {
+    width: 100%;
+    height: 10%;
+    position: absolute;
+    top: 375px;
+    right: 45px;
+    span {
+      width: 75%;
+      height: 100%;
+      font-family: var(--shabnam);
+      font-family: var(--perNum);
+      font-size: 14px;
+      color: black;
+      display: flex;
+      flex-flow: row wrap;
+    }
+  }
+  .price {
+    width: 100%;
+    height: 20%;
+    position: absolute;
+    top: 450px;
+    right: 2px;
+    display: flex;
+    flex-flow: row wrap;
+    border-top: 1px solid #e2e8f0;
+    align-items: center;
+    .number {
+      font-family: var(--perNum);
+      font-size: 20px;
+      color: #0a5abd;
+      font-weight: bold;
+      font-size: 18px;
+      position: absolute;
+      right: 200px;
+    }
+    .toman {
+      font-family: var(--shabnam);
+      font-size: 14px;
+      color: black;
+      position: absolute;
+      right: 279px;
+    }
+  }
+}
+.card_12 {
+  width: 19%;
+  height: 70%;
+  background-color: white;
+  border-radius: 12px;
+  border-color: #e2e8f0;
+  display: flex;
+  flex-flow: row wrap;
+  position: absolute;
+  top: 1960px;
+  right: 1190px;
+  justify-content: center;
+  box-shadow: 0 0 3px 0 rgba(0, 0, 0, 0.2);
+
+  a:hover {
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    border-radius: 12px;
+  }
+  .img__card {
+    width: 95%;
+    height: auto;
+    padding-top: 5px;
+    border-radius: 12px;
+  }
+  .dot__dot {
+    width: 12px;
+    height: 12px;
+    img {
+      width: 25px;
+      height: 25px;
+      position: absolute;
+      right: 295px;
+      top: 0;
+    }
+  }
+  .txt__1 {
+    width: 100%;
+    height: 10%;
+    position: absolute;
+    top: 320px;
+    span {
+      width: 100%;
+      height: 100%;
+      font-family: var(--shabnam);
+      font-family: var(--perNum);
+      font-size: 12px;
+      color: black;
+      display: flex;
+      flex-flow: row wrap;
+      align-items: center;
+      justify-content: center;
+    }
+  }
+  .txt__2 {
+    width: 100%;
+    height: 10%;
+    position: absolute;
+    top: 375px;
+    right: 45px;
+    span {
+      width: 75%;
+      height: 100%;
+      font-family: var(--shabnam);
+      font-family: var(--perNum);
+      font-size: 14px;
+      color: black;
+      display: flex;
+      flex-flow: row wrap;
+    }
+  }
+  .price {
+    width: 100%;
+    height: 20%;
+    position: absolute;
+    top: 450px;
+    right: 2px;
+    display: flex;
+    flex-flow: row wrap;
+    border-top: 1px solid #e2e8f0;
+    align-items: center;
+    .number {
+      font-family: var(--perNum);
+      font-size: 20px;
+      color: #0a5abd;
+      font-weight: bold;
+      font-size: 18px;
+      position: absolute;
+      right: 200px;
+    }
+    .toman {
+      font-family: var(--shabnam);
+      font-size: 14px;
+      color: black;
+      position: absolute;
+      right: 279px;
+    }
+  }
+}
+.card_13 {
+  width: 19%;
+  height: 70%;
+  background-color: white;
+  border-radius: 12px;
+  border-color: #e2e8f0;
+  display: flex;
+  flex-flow: row wrap;
+  position: absolute;
+  top: 2515px;
+  right: 508px;
+  justify-content: center;
+  box-shadow: 0 0 3px 0 rgba(0, 0, 0, 0.2);
+
+  a:hover {
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    border-radius: 12px;
+  }
+  .img__card {
+    width: 95%;
+    height: auto;
+    padding-top: 5px;
+    border-radius: 12px;
+  }
+  .dot__dot {
+    width: 12px;
+    height: 12px;
+    img {
+      width: 25px;
+      height: 25px;
+      position: absolute;
+      right: 295px;
+      top: 0;
+    }
+  }
+  .txt__1 {
+    width: 100%;
+    height: 10%;
+    position: absolute;
+    top: 320px;
+    span {
+      width: 100%;
+      height: 100%;
+      font-family: var(--shabnam);
+      font-family: var(--perNum);
+      font-size: 12px;
+      color: black;
+      display: flex;
+      flex-flow: row wrap;
+      align-items: center;
+      justify-content: center;
+    }
+  }
+  .txt__2 {
+    width: 100%;
+    height: 10%;
+    position: absolute;
+    top: 375px;
+    right: 45px;
+    span {
+      width: 75%;
+      height: 100%;
+      font-family: var(--shabnam);
+      font-family: var(--perNum);
+      font-size: 14px;
+      color: black;
+      display: flex;
+      flex-flow: row wrap;
+    }
+  }
+  .price {
+    width: 100%;
+    height: 20%;
+    position: absolute;
+    top: 450px;
+    right: 2px;
+    display: flex;
+    flex-flow: row wrap;
+    border-top: 1px solid #e2e8f0;
+    align-items: center;
+    .number {
+      font-family: var(--perNum);
+      font-size: 20px;
+      color: #0a5abd;
+      font-weight: bold;
+      font-size: 18px;
+      position: absolute;
+      right: 200px;
+    }
+    .toman {
+      font-family: var(--shabnam);
+      font-size: 14px;
+      color: black;
+      position: absolute;
+      right: 279px;
+    }
+  }
+}
+.card_14 {
+  width: 19%;
+  height: 70%;
+  background-color: white;
+  border-radius: 12px;
+  border-color: #e2e8f0;
+  display: flex;
+  flex-flow: row wrap;
+  position: absolute;
+  top: 2515px;
+  right: 850px;
+  justify-content: center;
+  box-shadow: 0 0 3px 0 rgba(0, 0, 0, 0.2);
+
+  a:hover {
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    border-radius: 12px;
+  }
+  .img__card {
+    width: 95%;
+    height: auto;
+    padding-top: 5px;
+    border-radius: 12px;
+  }
+  .dot__dot {
+    width: 12px;
+    height: 12px;
+    img {
+      width: 25px;
+      height: 25px;
+      position: absolute;
+      right: 295px;
+      top: 0;
+    }
+  }
+  .txt__1 {
+    width: 100%;
+    height: 10%;
+    position: absolute;
+    top: 320px;
+    span {
+      width: 100%;
+      height: 100%;
+      font-family: var(--shabnam);
+      font-family: var(--perNum);
+      font-size: 12px;
+      color: black;
+      display: flex;
+      flex-flow: row wrap;
+      align-items: center;
+      justify-content: center;
+    }
+  }
+  .txt__2 {
+    width: 100%;
+    height: 10%;
+    position: absolute;
+    top: 375px;
+    right: 45px;
+    span {
+      width: 75%;
+      height: 100%;
+      font-family: var(--shabnam);
+      font-family: var(--perNum);
+      font-size: 14px;
+      color: black;
+      display: flex;
+      flex-flow: row wrap;
+    }
+  }
+  .price {
+    width: 100%;
+    height: 20%;
+    position: absolute;
+    top: 450px;
+    right: 2px;
+    display: flex;
+    flex-flow: row wrap;
+    border-top: 1px solid #e2e8f0;
+    align-items: center;
+    .number {
+      font-family: var(--perNum);
+      font-size: 20px;
+      color: #0a5abd;
+      font-weight: bold;
+      font-size: 18px;
+      position: absolute;
+      right: 200px;
+    }
+    .toman {
+      font-family: var(--shabnam);
+      font-size: 14px;
+      color: black;
+      position: absolute;
+      right: 279px;
+    }
+  }
+}
+.card_15 {
+  width: 19%;
+  height: 70%;
+  background-color: white;
+  border-radius: 12px;
+  border-color: #e2e8f0;
+  display: flex;
+  flex-flow: row wrap;
+  position: absolute;
+  top: 1405px;
+  right: 1190px;
+  justify-content: center;
+  box-shadow: 0 0 3px 0 rgba(0, 0, 0, 0.2);
+
+  a:hover {
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    border-radius: 12px;
+  }
+  .img__card {
+    width: 95%;
+    height: auto;
+    padding-top: 5px;
+    border-radius: 12px;
+  }
+  .dot__dot {
+    width: 12px;
+    height: 12px;
+    img {
+      width: 25px;
+      height: 25px;
+      position: absolute;
+      right: 295px;
+      top: 0;
+    }
+  }
+  .txt__1 {
+    width: 100%;
+    height: 10%;
+    position: absolute;
+    top: 320px;
+    span {
+      width: 100%;
+      height: 100%;
+      font-family: var(--shabnam);
+      font-family: var(--perNum);
+      font-size: 12px;
+      color: black;
+      display: flex;
+      flex-flow: row wrap;
+      align-items: center;
+      justify-content: center;
+    }
+  }
+  .txt__2 {
+    width: 100%;
+    height: 10%;
+    position: absolute;
+    top: 375px;
+    right: 45px;
+    span {
+      width: 75%;
+      height: 100%;
+      font-family: var(--shabnam);
+      font-family: var(--perNum);
+      font-size: 14px;
+      color: black;
+      display: flex;
+      flex-flow: row wrap;
+    }
+  }
+  .price {
+    width: 100%;
+    height: 20%;
+    position: absolute;
+    top: 450px;
+    right: 2px;
+    display: flex;
+    flex-flow: row wrap;
+    border-top: 1px solid #e2e8f0;
+    align-items: center;
+    .number {
+      font-family: var(--perNum);
+      font-size: 20px;
+      color: #0a5abd;
+      font-weight: bold;
+      font-size: 18px;
+      position: absolute;
+      right: 200px;
+    }
+    .toman {
+      font-family: var(--shabnam);
+      font-size: 14px;
+      color: black;
+      position: absolute;
+      right: 279px;
+    }
+  }
+}
+.card_16 {
+  width: 19%;
+  height: 70%;
+  background-color: white;
+  border-radius: 12px;
+  border-color: #e2e8f0;
+  display: flex;
+  flex-flow: row wrap;
+  position: absolute;
+  top: 2515px;
+  right: 1190px;
+  justify-content: center;
+  box-shadow: 0 0 3px 0 rgba(0, 0, 0, 0.2);
+
+  a:hover {
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    border-radius: 12px;
+  }
+  .img__card {
+    width: 95%;
+    height: auto;
+    padding-top: 5px;
+    border-radius: 12px;
+  }
+  .dot__dot {
+    width: 12px;
+    height: 12px;
+    img {
+      width: 25px;
+      height: 25px;
+      position: absolute;
+      right: 295px;
+      top: 0;
+    }
+  }
+  .txt__1 {
+    width: 100%;
+    height: 10%;
+    position: absolute;
+    top: 320px;
+    span {
+      width: 100%;
+      height: 100%;
+      font-family: var(--shabnam);
+      font-family: var(--perNum);
+      font-size: 12px;
+      color: black;
+      display: flex;
+      flex-flow: row wrap;
+      align-items: center;
+      justify-content: center;
+    }
+  }
+  .txt__2 {
+    width: 100%;
+    height: 10%;
+    position: absolute;
+    top: 375px;
+    right: 45px;
+    span {
+      width: 75%;
+      height: 100%;
+      font-family: var(--shabnam);
+      font-family: var(--perNum);
+      font-size: 14px;
+      color: black;
+      display: flex;
+      flex-flow: row wrap;
+    }
+  }
+  .price {
+    width: 100%;
+    height: 20%;
+    position: absolute;
+    top: 450px;
+    right: 2px;
+    display: flex;
+    flex-flow: row wrap;
+    border-top: 1px solid #e2e8f0;
+    align-items: center;
+    .number {
+      font-family: var(--perNum);
+      font-size: 20px;
+      color: #0a5abd;
+      font-weight: bold;
+      font-size: 18px;
+      position: absolute;
+      right: 200px;
+    }
+    .toman {
+      font-family: var(--shabnam);
+      font-size: 14px;
+      color: black;
+      position: absolute;
+      right: 279px;
+    }
+  }
+}
+.card_17 {
+  width: 19%;
+  height: 70%;
+  background-color: white;
+  border-radius: 12px;
+  border-color: #e2e8f0;
+  display: flex;
+  flex-flow: row wrap;
+  position: absolute;
+  top: 3070px;
+  right: 508px;
+  justify-content: center;
+  box-shadow: 0 0 3px 0 rgba(0, 0, 0, 0.2);
+
+  a:hover {
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    border-radius: 12px;
+  }
+  .img__card {
+    width: 95%;
+    height: auto;
+    padding-top: 5px;
+    border-radius: 12px;
+  }
+  .dot__dot {
+    width: 12px;
+    height: 12px;
+    img {
+      width: 25px;
+      height: 25px;
+      position: absolute;
+      right: 295px;
+      top: 0;
+    }
+  }
+  .txt__1 {
+    width: 100%;
+    height: 10%;
+    position: absolute;
+    top: 320px;
+    span {
+      width: 100%;
+      height: 100%;
+      font-family: var(--shabnam);
+      font-family: var(--perNum);
+      font-size: 12px;
+      color: black;
+      display: flex;
+      flex-flow: row wrap;
+      align-items: center;
+      justify-content: center;
+    }
+  }
+  .txt__2 {
+    width: 100%;
+    height: 10%;
+    position: absolute;
+    top: 375px;
+    right: 45px;
+    span {
+      width: 75%;
+      height: 100%;
+      font-family: var(--shabnam);
+      font-family: var(--perNum);
+      font-size: 14px;
+      color: black;
+      display: flex;
+      flex-flow: row wrap;
+    }
+  }
+  .price {
+    width: 100%;
+    height: 20%;
+    position: absolute;
+    top: 450px;
+    right: 2px;
+    display: flex;
+    flex-flow: row wrap;
+    border-top: 1px solid #e2e8f0;
+    align-items: center;
+    .number {
+      font-family: var(--perNum);
+      font-size: 20px;
+      color: #0a5abd;
+      font-weight: bold;
+      font-size: 18px;
+      position: absolute;
+      right: 200px;
+    }
+    .toman {
+      font-family: var(--shabnam);
+      font-size: 14px;
+      color: black;
+      position: absolute;
+      right: 279px;
+    }
+  }
+}
+.card_18 {
+  width: 19%;
+  height: 70%;
+  background-color: white;
+  border-radius: 12px;
+  border-color: #e2e8f0;
+  display: flex;
+  flex-flow: row wrap;
+  position: absolute;
+  top: 3070px;
+  right: 850px;
+  justify-content: center;
+  box-shadow: 0 0 3px 0 rgba(0, 0, 0, 0.2);
+
+  a:hover {
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    border-radius: 12px;
+  }
+  .img__card {
+    width: 95%;
+    height: auto;
+    padding-top: 5px;
+    border-radius: 12px;
+  }
+  .dot__dot {
+    width: 12px;
+    height: 12px;
+    img {
+      width: 25px;
+      height: 25px;
+      position: absolute;
+      right: 295px;
+      top: 0;
+    }
+  }
+  .txt__1 {
+    width: 100%;
+    height: 10%;
+    position: absolute;
+    top: 320px;
+    span {
+      width: 100%;
+      height: 100%;
+      font-family: var(--shabnam);
+      font-family: var(--perNum);
+      font-size: 12px;
+      color: black;
+      display: flex;
+      flex-flow: row wrap;
+      align-items: center;
+      justify-content: center;
+    }
+  }
+  .txt__2 {
+    width: 100%;
+    height: 10%;
+    position: absolute;
+    top: 375px;
+    right: 45px;
+    span {
+      width: 75%;
+      height: 100%;
+      font-family: var(--shabnam);
+      font-family: var(--perNum);
+      font-size: 14px;
+      color: black;
+      display: flex;
+      flex-flow: row wrap;
+    }
+  }
+  .price {
+    width: 100%;
+    height: 20%;
+    position: absolute;
+    top: 450px;
+    right: 2px;
+    display: flex;
+    flex-flow: row wrap;
+    border-top: 1px solid #e2e8f0;
+    align-items: center;
+    .number {
+      font-family: var(--perNum);
+      font-size: 20px;
+      color: #0a5abd;
+      font-weight: bold;
+      font-size: 18px;
+      position: absolute;
+      right: 200px;
+    }
+    .toman {
+      font-family: var(--shabnam);
+      font-size: 14px;
+      color: black;
+      position: absolute;
+      right: 279px;
+    }
+  }
+}
+.card_19 {
+  width: 19%;
+  height: 70%;
+  background-color: white;
+  border-radius: 12px;
+  border-color: #e2e8f0;
+  display: flex;
+  flex-flow: row wrap;
+  position: absolute;
+  top: 3070px;
+  right: 1190px;
+  justify-content: center;
+  box-shadow: 0 0 3px 0 rgba(0, 0, 0, 0.2);
+
+  a:hover {
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    border-radius: 12px;
+  }
+  .img__card {
+    width: 95%;
+    height: auto;
+    padding-top: 5px;
+    border-radius: 12px;
+  }
+  .dot__dot {
+    width: 12px;
+    height: 12px;
+    img {
+      width: 25px;
+      height: 25px;
+      position: absolute;
+      right: 295px;
+      top: 0;
+    }
+  }
+  .txt__1 {
+    width: 100%;
+    height: 10%;
+    position: absolute;
+    top: 320px;
+    span {
+      width: 100%;
+      height: 100%;
+      font-family: var(--shabnam);
+      font-family: var(--perNum);
+      font-size: 12px;
+      color: black;
+      display: flex;
+      flex-flow: row wrap;
+      align-items: center;
+      justify-content: center;
+    }
+  }
+  .txt__2 {
+    width: 100%;
+    height: 10%;
+    position: absolute;
+    top: 375px;
+    right: 45px;
+    span {
+      width: 75%;
+      height: 100%;
+      font-family: var(--shabnam);
+      font-family: var(--perNum);
+      font-size: 14px;
+      color: black;
+      display: flex;
+      flex-flow: row wrap;
+    }
+  }
+  .price {
+    width: 100%;
+    height: 20%;
+    position: absolute;
+    top: 450px;
+    right: 2px;
+    display: flex;
+    flex-flow: row wrap;
+    border-top: 1px solid #e2e8f0;
+    align-items: center;
+    .number {
+      font-family: var(--perNum);
+      font-size: 20px;
+      color: #0a5abd;
+      font-weight: bold;
+      font-size: 18px;
+      position: absolute;
+      right: 200px;
+    }
+    .toman {
+      font-family: var(--shabnam);
+      font-size: 14px;
+      color: black;
+      position: absolute;
+      right: 279px;
+    }
+  }
+}
+.card_20 {
+  width: 19%;
+  height: 70%;
+  background-color: white;
+  border-radius: 12px;
+  border-color: #e2e8f0;
+  display: flex;
+  flex-flow: row wrap;
+  position: absolute;
+  top: 3625px;
+  right: 508px;
+  justify-content: center;
+  box-shadow: 0 0 3px 0 rgba(0, 0, 0, 0.2);
+
+  a:hover {
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    border-radius: 12px;
+  }
+  .img__card {
+    width: 95%;
+    height: auto;
+    padding-top: 5px;
+    border-radius: 12px;
+  }
+  .dot__dot {
+    width: 12px;
+    height: 12px;
+    img {
+      width: 25px;
+      height: 25px;
+      position: absolute;
+      right: 295px;
+      top: 0;
+    }
+  }
+  .txt__1 {
+    width: 100%;
+    height: 10%;
+    position: absolute;
+    top: 320px;
+    span {
+      width: 100%;
+      height: 100%;
+      font-family: var(--shabnam);
+      font-family: var(--perNum);
+      font-size: 12px;
+      color: black;
+      display: flex;
+      flex-flow: row wrap;
+      align-items: center;
+      justify-content: center;
+    }
+  }
+  .txt__2 {
+    width: 100%;
+    height: 10%;
+    position: absolute;
+    top: 375px;
+    right: 45px;
+    span {
+      width: 75%;
+      height: 100%;
+      font-family: var(--shabnam);
+      font-family: var(--perNum);
+      font-size: 14px;
+      color: black;
+      display: flex;
+      flex-flow: row wrap;
+    }
+  }
+  .price {
+    width: 100%;
+    height: 20%;
+    position: absolute;
+    top: 450px;
+    right: 2px;
+    display: flex;
+    flex-flow: row wrap;
+    border-top: 1px solid #e2e8f0;
+    align-items: center;
+    .number {
+      font-family: var(--perNum);
+      font-size: 20px;
+      color: #0a5abd;
+      font-weight: bold;
+      font-size: 18px;
+      position: absolute;
+      right: 200px;
+    }
+    .toman {
+      font-family: var(--shabnam);
+      font-size: 14px;
+      color: black;
+      position: absolute;
+      right: 279px;
+    }
+  }
+}
+.card_21 {
+  width: 19%;
+  height: 70%;
+  background-color: white;
+  border-radius: 12px;
+  border-color: #e2e8f0;
+  display: flex;
+  flex-flow: row wrap;
+  position: absolute;
+  top: 3625px;
+  right: 850px;
+  justify-content: center;
+  box-shadow: 0 0 3px 0 rgba(0, 0, 0, 0.2);
+
+  a:hover {
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    border-radius: 12px;
+  }
+  .img__card {
+    width: 95%;
+    height: auto;
+    padding-top: 5px;
+    border-radius: 12px;
+  }
+  .dot__dot {
+    width: 12px;
+    height: 12px;
+    img {
+      width: 25px;
+      height: 25px;
+      position: absolute;
+      right: 295px;
+      top: 0;
+    }
+  }
+  .txt__1 {
+    width: 100%;
+    height: 10%;
+    position: absolute;
+    top: 320px;
+    span {
+      width: 100%;
+      height: 100%;
+      font-family: var(--shabnam);
+      font-family: var(--perNum);
+      font-size: 12px;
+      color: black;
+      display: flex;
+      flex-flow: row wrap;
+      align-items: center;
+      justify-content: center;
+    }
+  }
+  .txt__2 {
+    width: 100%;
+    height: 10%;
+    position: absolute;
+    top: 375px;
+    right: 45px;
+    span {
+      width: 75%;
+      height: 100%;
+      font-family: var(--shabnam);
+      font-family: var(--perNum);
+      font-size: 14px;
+      color: black;
+      display: flex;
+      flex-flow: row wrap;
+    }
+  }
+  .price {
+    width: 100%;
+    height: 20%;
+    position: absolute;
+    top: 450px;
+    right: 2px;
+    display: flex;
+    flex-flow: row wrap;
+    border-top: 1px solid #e2e8f0;
+    align-items: center;
+    .number {
+      font-family: var(--perNum);
+      font-size: 20px;
+      color: #0a5abd;
+      font-weight: bold;
+      font-size: 18px;
+      position: absolute;
+      right: 200px;
+    }
+    .toman {
+      font-family: var(--shabnam);
+      font-size: 14px;
+      color: black;
+      position: absolute;
+      right: 279px;
+    }
+  }
+}
+.card_22 {
+  width: 19%;
+  height: 70%;
+  background-color: white;
+  border-radius: 12px;
+  border-color: #e2e8f0;
+  display: flex;
+  flex-flow: row wrap;
+  position: absolute;
+  top: 3625px;
+  right: 1190px;
+  justify-content: center;
+  box-shadow: 0 0 3px 0 rgba(0, 0, 0, 0.2);
+
+  a:hover {
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    border-radius: 12px;
+  }
+  .img__card {
+    width: 95%;
+    height: auto;
+    padding-top: 5px;
+    border-radius: 12px;
+  }
+  .dot__dot {
+    width: 12px;
+    height: 12px;
+    img {
+      width: 25px;
+      height: 25px;
+      position: absolute;
+      right: 295px;
+      top: 0;
+    }
+  }
+  .txt__1 {
+    width: 100%;
+    height: 10%;
+    position: absolute;
+    top: 320px;
+    span {
+      width: 100%;
+      height: 100%;
+      font-family: var(--shabnam);
+      font-family: var(--perNum);
+      font-size: 12px;
+      color: black;
+      display: flex;
+      flex-flow: row wrap;
+      align-items: center;
+      justify-content: center;
+    }
+  }
+  .txt__2 {
+    width: 100%;
+    height: 10%;
+    position: absolute;
+    top: 375px;
+    right: 45px;
+    span {
+      width: 75%;
+      height: 100%;
+      font-family: var(--shabnam);
+      font-family: var(--perNum);
+      font-size: 14px;
+      color: black;
+      display: flex;
+      flex-flow: row wrap;
+    }
+  }
+  .price {
+    width: 100%;
+    height: 20%;
+    position: absolute;
+    top: 450px;
+    right: 2px;
+    display: flex;
+    flex-flow: row wrap;
+    border-top: 1px solid #e2e8f0;
+    align-items: center;
+    .number {
+      font-family: var(--perNum);
+      font-size: 20px;
+      color: #0a5abd;
+      font-weight: bold;
+      font-size: 18px;
+      position: absolute;
+      right: 200px;
+    }
+    .toman {
+      font-family: var(--shabnam);
+      font-size: 14px;
+      color: black;
+      position: absolute;
+      right: 279px;
+    }
+  }
+}
+.page {
+  width: 100%;
+  height: 100px;
+  background-color: white;
+  position: relative;
+  top: 2180px;
+  margin-top: 22px;
+  margin-bottom: 25px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  .number {
+    width: 60.2%;
+    height: 70%;
+    background: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 0 3px 0 rgba(0, 0, 0, 0.3);
+    border-radius: 15px;
+    margin-right: 320px;
+    a {
+      padding: 10px;
+      width: 25px;
+      height: 25px;
+      text-decoration: none;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      .txt_num_1 {
+        font-family: var(--perNum);
+        color: #757575;
+        font-size: 14px;
+      }
+      .svg {
+        position: absolute;
+        width: 15px;
+        height: 15px;
+        color: #757575;
+        position: absolute;
+        top: 43px;
+      }
+    }
+  }
+}
+.namayesh_bishtar {
+  width: 100%;
+  height: 200px;
+  background-color: white;
+  position: relative;
+  top: 2160px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  .txt_na_1 {
+    width: 55%;
+    height: 100%;
+    max-height: 100px;
+    overflow-y: auto;
+    font-family: var(--shabnam);
+    font-size: 16px;
+    color: #757575;
+    text-align: justify;
+    box-shadow: 0 0 3px 0 rgba(0, 0, 0, 0.3);
+    border-radius: 12px;
+    margin-right: 320px;
+    padding: 35px;
+    span {
+      display: block;
+    }
+  }
+}
+.form_form {
+  width: 100%;
+  height: 600px;
+  background-color:white;
+  position: relative;
+  top: 2170px;
+  display: flex;
+  justify-content: center;
+
+  .form_1 {
+    width: 35%;
+    height: 50%;
+    border-radius: 5px;
+    background-color: white;
+    position: absolute;
+     box-shadow: 0 0 3px 0 rgba(255, 253, 253, 0.3);
+      border: rgb(230, 221, 221);
+    textarea {
+      width: 90%;
+      height: 80%;
+      margin-top: 9px;
+      font-family: var(--shabnam);
+      font-size: 14px;
+      box-shadow: 0 0 3px 0 rgba(141, 137, 137, 0.4);
+      border: rgb(105, 101, 101);
+      padding: 15px;
+      margin-right: 25px;
+      border-radius: 12px;
+    }
+  }
+  .form_2 {
+    width: 25%;
+    height: 50%;
+    border-radius: 5px;
+    background-color: white;
+    position: absolute;
+    margin: 65px;
+    top: -25px;
+    right: 1100px;
+    label {
+      display: block;
+    }
+
+    input[type="text"],
+    select {
+      width: 30%;
+      padding: 12px;
+      margin: 8px 0;
+      display: inline-block;
+      border: 1px solid #ccc;
+      border-radius: 12px;
+      box-sizing: border-box;
+      font-family: var(--perNum);
+      font-family: var(--shabnam);
+    }
+  }
+  .button_submit {
+    width: 50%;
+    height: 10%;
+    background-color: white;
+    position: relative;
+    right: 45px;
+    top: 490px;
+
+    button {
+      width: 20%;
+      height: 45px;
+      background-color: #c1bcbc;
+      color: white;
+      padding: 14px;
+      margin: 25px 0;
+      border: none;
+      border-radius: 4px;
+      cursor: pointer;
+      display: flex;
+      line-height: 5px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-family: var(--shabnam);
+      font-size: 14px;
+      border-radius: 12px;
+    }
+  }
+  .form_3 {
+    width: 25%;
+    height: 20%;
+    border-radius: 5px;
+    background-color: white;
+    position: absolute;
+    margin: 50px;
+    top: 310px;
+    right: 600px;
+    display: flex;
+    flex-flow: row wrap;
+    input[type="text"],
+    select {
+      width: 70%;
+      padding: 12px;
+      margin: 8px 0;
+      display: inline-block;
+      border: 1px solid #ccc;
+      border-radius: 4px;
+      box-sizing: border-box;
+      font-family: var(--perNum);
+      font-size: 14px;
+    }
+    .image {
+      width: 200px;
+      height: 65%;
+    }
+  }
+  /*.nazar{
+    width: 100%;
+    height: 300px;
+    background-color: #007bff;
+    position: absolute;
+    top: 590px;
+
+    .txt_1{
+      width: 10%;
+      height: 20px;
+      font-family: var(--shabnam);
+      font-size: 20px;
+      font-weight: 600;
+      margin:15px;
+      padding: 15px;
+   
+    }
+    .txt_2{
+  
+    position: absolute;
+    top: 20px;
+    right: -5px;
+    margin: 35px;
+    .svg{
+      width: 24px;
+      height: 24px;
+    }
+    }
+  }*/
+
+}

@@ -1,0 +1,20 @@
+* {
+  padding: 0;
+  margin: 0;
+}
+.wraper {
+  width: 100%;
+}
+:root {
+  --shabnam: shabnam;
+  --perNum: perNum;
+  --hovertext: #0a295a;
+}
+@font-face {
+  font-family: shabnam;
+  src: url(../fonts/Shabnam.woff);
+}
+@font-face {
+  font-family: perNum;
+  src: url(../fonts/perNum.woff);
+}
